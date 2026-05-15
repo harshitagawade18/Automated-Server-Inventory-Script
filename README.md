@@ -19,5 +19,5 @@ server_report.txt
 ## How to Run
 ```bash
 chmod +x server_inventory.sh
-bash server_inventory.sh
+bash server_report.sh
 ```
